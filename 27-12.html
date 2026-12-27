@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    background:transparent;
+    overflow:hidden;
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.barra{
+    position:fixed;
+    bottom:0;
+    left:0;
+    width:100%;
+    height:80px;
+    background:rgba(0,0,0,0.95);
+    border-top:4px solid #0066ff;
+    overflow:hidden;
+}
+
+.logo{
+    position:absolute;
+    left:0;
+    top:0;
+    width:320px;
+    height:80px;
+    background:#111;
+    color:#fff;
+    font-size:22px;
+    font-weight:bold;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    border-right:2px solid #0066ff;
+    z-index:10;
+}
+
+.texto{
+    position:absolute;
+    white-space:nowrap;
+    color:#fff;
+    font-size:30px;
+    font-weight:bold;
+    line-height:80px;
+    animation:rolagem 40s linear infinite;
+}
+
+.destaque{
+    color:#0066ff;
+}
+
+@keyframes rolagem{
+    from{
+        transform:translateX(1920px);
+    }
+
+    to{
+        transform:translateX(-100%);
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="barra">
+
+    <div class="logo">
+        🔴 IPDA AO VIVO
+    </div>
+
+    <div class="texto" id="vinheta"></div>
+
+</div>
+
+<script>
+
+// ===== ALTERE APENAS ESTAS LINHAS =====
+
+const culto = "MISSÕES";
+const ministracao = "COOP. FERNANDO";
+const dataEvento = "27/12/2026";
+const horario = "19H00";
+
+// ======================================
+
+document.getElementById("vinheta").innerHTML = `
+<span class="destaque">IGREJA PENTECOSTAL DEUS É AMOR</span>
+&nbsp;&nbsp;•&nbsp;&nbsp;
+CULTO: ${culto}
+&nbsp;&nbsp;•&nbsp;&nbsp;
+MINISTRAÇÃO: ${ministracao}
+&nbsp;&nbsp;•&nbsp;&nbsp;
+DATA: ${dataEvento}
+&nbsp;&nbsp;•&nbsp;&nbsp;
+HORÁRIO: ${horario}
+&nbsp;&nbsp;•&nbsp;&nbsp;
+AV. JOÃO DE DEUS COSTA Nº 300
+&nbsp;&nbsp;•&nbsp;&nbsp;
+FAÇA SEU PEDIDO DE ORAÇÃO EM NOSSO SITE: WWW.IPDA.SITESETORIALCONTAGEM.COM.BR
+&nbsp;&nbsp;•&nbsp;&nbsp;
+COMPARTILHE ESTA TRANSMISSÃO
+&nbsp;&nbsp;•&nbsp;&nbsp;
+IPDA • MAIS QUE UMA IGREJA, UMA FAMÍLIA
+`;
+
+</script>
+
+</body>
+</html>
